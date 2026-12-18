@@ -1,0 +1,12 @@
+Task 001: Organize the repo structure
+
+Goal:       Create the folders the project needs and organize the repo so it
+            stays easy to navigate as it grows.
+Context:    The repo is flat today (agent.py and simple_essay.py at the root).
+            See README.md for the roadmap. The structure will keep evolving, so
+            start small: create a folder only when something goes into it, and
+            document the layout and how it is expected to change.
+Done when:  The folders the project needs now are in place and existing files
+            are moved without breaking the quick start in README.md. The layout
+            is documented (for example a Repo structure section in README.md).
+            You raise a pull request for review.
